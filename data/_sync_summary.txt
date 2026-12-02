@@ -1,9 +1,9 @@
-Позиций в прайсе: 853
-Товаров на сайте после синхронизации: 860
+Позиций в прайсе: 845
+Товаров на сайте после синхронизации: 863
 Изменено: 0
 Новых: 0
 Нет в прайсе (сняты с наличия): 0
-Сопоставлено по похожему названию: 18
+Сопоставлено по похожему названию: 21
 
 == Изменения ==
 
@@ -18,6 +18,7 @@
   [BVLGARI] «AQVA POUR HOMME ATLANTIQVE 2025» → «AQVA POUR HOMME ATLANTIQVE» (soft)
   [BOADICEA THE VICTORIOUS] «AURICA 2025» → «AURICA» (soft)
   [CHANEL] «CHANCE 2024» → «CHANCE(усил версия)» (soft)
+  [CREED] «AVENTUS 2026» → «AVENTUS» (soft)
   [DIOR] «SAUVAGE (акция)» → «SAUVAGE» (soft)
   [ESCENTRIC MOLECULE] «INTELLIGENCE &FANTASY VOLUME 1 •BEAUTIFUL MIND SERIES• Игры разума 1» → «INTELLIGENCE AND FANTASY VOLUME 1 (Игры разума 1)» (soft)
   [ESCENTRIC MOLECULE] «INTELLIGENCE &FANTASY VOLUME 1 •BEAUTIFUL MIND SERIES• Игры разума 1» → «INTELLIGENCE AND FANTASY VOLUME 1 (Игры разума 1)» (soft)
@@ -29,6 +30,8 @@
   [LANCOME] «LA VIE EST BELLE L'ECLAТ» → «LA VIE EST BELLE L'ECLAT» (fuzzy 0.94)
   [LOUIS VUITTON] «AFTERNOON SWIM 2025» → «AFTERNOON SWIM» (soft)
   [LOUIS VUITTON] «IMAGINATION 2026» → «IMAGINATION(усил версия)» (soft)
+  [LOUIS VUITTON] «STELLAR TIMES» → «STELLAR TIMES(усил версия)» (soft)
+  [LOUIS VUITTON] «SYMPHONY» → «SYMPHONY усил версия» (prefix)
   [MANCERA] «CEDRAT BOISE(2026)» → «CEDRAT BOISE» (soft)
   [PHILIPP PLEIN PARFUMS] «NO LIMIT$» → «NO LIMITS» (fuzzy 0.92)
   [XERJOFF SOSPIRO] «GRAN BALLО» → «GRAN BALLO» (fuzzy 0.88)
